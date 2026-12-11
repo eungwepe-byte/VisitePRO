@@ -55,7 +55,7 @@ d'export et la sauvegarde locale se comportent alors de manière identique.
 
 ## Installer sur mobile / bureau
 
-Le fichier `manifest.webmanifest` et les icônes du dossier `icons/` permettent l'installation
+Le fichier `manifest.webmanifest` et les icônes livrées à la racine du dépôt permettent l'installation
 (icône d'application, écran d'accueil, affichage plein écran) lorsque l'application est servie
 en HTTPS :
 
@@ -72,12 +72,11 @@ Le favicon et le logo de démarrage sont également intégrés directement dans 
 .
 ├── index.html              # application complète (HTML/CSS/JS, jsPDF 2.5.1 intégré)
 ├── manifest.webmanifest    # métadonnées d'installation (nom, couleurs, icônes)
-├── icons/
-│   ├── icon-192.png         # icône 192 × 192 (installation / Android)
-│   ├── icon-512.png         # icône 512 × 512 (Play Store, écrans haute résolution)
-│   ├── icon-maskable-512.png# variante « maskable » (recadrage sécurisé par les OS)
-│   ├── apple-touch-icon.png # 180 × 180 (écran d'accueil iOS)
-│   └── favicon-32.png       # favicon de secours (1110 octets)
+├── icon-192.png            # icône 192 × 192 (installation / Android)
+├── icon-512.png            # icône 512 × 512 (écrans haute résolution)
+├── icon-maskable-512.png   # variante « maskable » (recadrage sécurisé par les OS)
+├── apple-touch-icon.png    # 180 × 180 (écran d'accueil iOS)
+└── favicon-32.png          # favicon de secours
 ├── README.md
 ├── ATTRIBUTION.md
 └── .gitignore
