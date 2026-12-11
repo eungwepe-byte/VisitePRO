@@ -11,8 +11,10 @@ Fichiers à déposer à la RACINE du dépôt (et non dans un sous-dossier) :
 Fichiers de référence (non utilisés par le manifeste) :
   logo-visitepro.png      le logo de l'application isolé sur fond blanc, 512 × 512
                           (extrait de l'image VisitePRO.jpg jointe)
-  VisitePRO.jpg           la capture d'écran fournie par l'utilisateur ; elle sert
-                          de référence visuelle, elle n'est pas utilisée comme icône
+  VisitePRO.jpg           version compressée de la capture d'écran fournie
+                          (512 × 512, ~26 Ko) ; référence visuelle, pas utilisée
+                          comme icône. La version originale (2048 × 2048,
+                          1,4 Mo) reste disponible dans le fil.
 
 Procédure GitHub
   1. github.com/eungwepe-byte/VisitePRO → Add file → Upload files
